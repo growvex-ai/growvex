@@ -1,0 +1,6 @@
+{
+  "name": "Growvex — Official Business Website",
+  "description": "Growvex helps businesses modernize, automate, grow, and operate more efficiently through intelligent technology, AI automation, AI assistants, and digital solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

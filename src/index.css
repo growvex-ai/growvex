@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-midnight: #101722;
+    --bg-graphite: #252D38;
+    --accent-gold: #D6B36A;
+  }
+
+  body {
+    background-color: var(--bg-midnight);
+    color: #F3F4F6;
+    font-family: 'Inter', sans-serif;
+  }
+
+  html[lang="ar"] body {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+  }
+
+  html[lang="ar"] h1, 
+  html[lang="ar"] h2, 
+  html[lang="ar"] h3, 
+  html[lang="ar"] h4, 
+  html[lang="ar"] h5, 
+  html[lang="ar"] h6 {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    font-weight: 700;
+  }
+}
+
+/* Custom styling for editorial cleanliness (removing AI gradients & excessive glowing effects) */
+.growvex-card {
+  background-color: #161F2E;
+  border: 1px solid #252D38;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.growvex-card:hover {
+  border-color: #D6B36A;
+}
+
+.growvex-button-primary {
+  background-color: #D6B36A;
+  color: #101722;
+  font-family: 'Space Grotesk', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.growvex-button-primary:hover {
+  filter: brightness(1.08);
+}
+
+.growvex-button-secondary {
+  background-color: #252D38;
+  color: #FFFFFF;
+  border: 1px solid #374151;
+  font-family: 'Space Grotesk', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.growvex-button-secondary:hover {
+  border-color: #D6B36A;
+  background-color: #1F2937;
+}
