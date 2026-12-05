@@ -12,7 +12,7 @@ export const BRAND_CONFIG = {
     twitter: "https://twitter.com/growvex",
     github: "",
   },
-  logoPath: "/public/assets/aistudio/afef6e98-323f-4916-af81-15c577bfeb8a_d0dcb4f3.png",
+  logoPath: "/assets/aistudio/afef6e98-323f-4916-af81-15c577bfeb8a.png",
   foundedYear: "2024",
   primaryRegion: "Riyadh, Kingdom of Saudi Arabia & International",
 };
