@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://growvex.com/sitemap.xml
+Sitemap: https://growvex-eta.vercel.app/sitemap.xml
